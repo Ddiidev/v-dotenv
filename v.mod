@@ -1,5 +1,5 @@
 Module {
-	name: 'dotenv'
+	name: 'ken0x0a.dotenv'
 	description: 'dotenv for Vlang'
 	version: '1.0.0'
 	license: 'MIT'
